@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/neko-snack-stock",
+  "version": "0.1.0",
+  "description": "Bounded fictional snack inventory and actual visible tray counts, undo and JSON export. No real inventory transactions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "snack-stock.css",
+    "snack-stock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mori-neko-cafe-ui.git",
+    "directory": "snack-stock"
+  }
+}
