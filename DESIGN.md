@@ -1,0 +1,4 @@
+# Mori Neko Cafe design
+A cozy original cat-themed cafe manga with cream paper, espresso type, strawberry trim, mint accents and a striped shop awning. Characters interact with tactile cafe objects, with cats in separate resting spaces rather than food preparation. Print receipts, visible liquid layers, measurement bars, tabletop floor plans, individual pastry trays and an emptying cup create causal interfaces rather than decorative dashboards.
+
+Actual model state drives the visuals. Receipt totals use invented integer point prices; cup volumes round while preserving the exact total; prep quantities scale from a two-portion example; table assignment respects capacity; tray counts reflect stock; the break timer uses elapsed browser time. Native keyboard and touch controls, reversible local changes, reduced-motion paths, and suitable local exports. No real orders, payments or bookings.
