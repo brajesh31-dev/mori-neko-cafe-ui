@@ -1,0 +1,32 @@
+{
+  "name": "@brajesh31-dev/mori-neko-cafe-ui",
+  "version": "0.1.0",
+  "description": "Six original manga cafe UI components with local fictional menus, ratios, capacity, stock and timer.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "receipt-counter",
+    "drink-builder",
+    "recipe-scale",
+    "table-plan",
+    "snack-stock",
+    "visit-card"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mori-neko-cafe-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "cafe",
+    "local",
+    "ui"
+  ]
+}
