@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/neko-drink-builder",
+  "version": "0.1.0",
+  "description": "Digital liquid ratios with total-preserving rounding and exact visual layer proportions. Not a real recipe.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "drink-builder.css",
+    "drink-builder.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mori-neko-cafe-ui.git",
+    "directory": "drink-builder"
+  }
+}
