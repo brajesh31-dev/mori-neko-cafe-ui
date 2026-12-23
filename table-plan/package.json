@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/neko-table-plan",
+  "version": "0.1.0",
+  "description": "Assign a fictional party to a table that meets capacity; release and undo. No actual cafe reservation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "table-plan.css",
+    "table-plan.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mori-neko-cafe-ui.git",
+    "directory": "table-plan"
+  }
+}
