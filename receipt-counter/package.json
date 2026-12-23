@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/neko-receipt-counter",
+  "version": "0.1.0",
+  "description": "A fictional point receipt with bounded quantities, exact totals, undo and text export. No real orders.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "receipt-counter.css",
+    "receipt-counter.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mori-neko-cafe-ui.git",
+    "directory": "receipt-counter"
+  }
+}
