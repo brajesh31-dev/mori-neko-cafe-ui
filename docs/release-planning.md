@@ -16,3 +16,7 @@ Each of the six chapter JS files uses local DOM and CSS state without embedded W
 - Do not treat existing local packaging commands, source manifests, previous run or candidate count as proof of current registry availability.
 
 The three local file outputs are fictional end-user downloads, not release assets. No real receipts, personal party names or inventory records belong in releases. See [testing](testing.md), [governance](governance.md), [LICENSE](../LICENSE).
+
+## Verified code-only preview outcome
+
+Exact source commit `c52b6d852a9e9c0663f2c22e55b0b151b6ddf4a4` passed the four hosted quality gates. The [GitHub-only release workflow](https://github.com/brajesh31-dev/mori-neko-cafe-ui/actions/runs/51983870814) completed all eight jobs; seven named GitHub prereleases and seven public original-code packages were verified. All 21 release attachments matched exact local archive hashes and sizes. [Distribution guide](DISTRIBUTION.md) and [durable inventory](STAGING-INVENTORY.md) document the scope. Fourteen npm archives remain stage-ready only, original fictional controls and artwork unchanged.
