@@ -1,0 +1,399 @@
+{
+  "slug": "receipt-counter",
+  "targetId": "counter",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#quantity",
+      "kind": "text",
+      "value": "0 ITEMS"
+    },
+    {
+      "selector": "#total",
+      "kind": "text",
+      "value": "0"
+    },
+    {
+      "selector": "#lines .line",
+      "kind": "count",
+      "value": 0
+    },
+    {
+      "selector": "#undo",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": "#clear",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": "#download",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": "button[aria-label=\"Add Mint milk\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Add Berry toast\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Add Cocoa cloud\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Add Cat cookie\"]",
+      "kind": "disabled",
+      "value": false
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Add Mint milk\"]",
+      "expect": [
+        {
+          "selector": "#quantity",
+          "kind": "text",
+          "value": "1 ITEMS"
+        },
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "4"
+        },
+        {
+          "selector": "#lines .line",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#download",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Mint milk\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".line[data-item=\"0\"] span",
+          "kind": "text",
+          "value": "1 \u00d7 Mint milk"
+        },
+        {
+          "selector": ".line[data-item=\"0\"] strong",
+          "kind": "text",
+          "value": "4 pt"
+        },
+        {
+          "selector": "button[aria-label=\"Add Berry toast\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cocoa cloud\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Add Cat cookie\"]",
+      "expect": [
+        {
+          "selector": "#quantity",
+          "kind": "text",
+          "value": "2 ITEMS"
+        },
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "7"
+        },
+        {
+          "selector": "#lines .line",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#download",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Mint milk\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".line[data-item=\"0\"] span",
+          "kind": "text",
+          "value": "1 \u00d7 Mint milk"
+        },
+        {
+          "selector": ".line[data-item=\"0\"] strong",
+          "kind": "text",
+          "value": "4 pt"
+        },
+        {
+          "selector": "button[aria-label=\"Add Berry toast\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cocoa cloud\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".line[data-item=\"3\"] span",
+          "kind": "text",
+          "value": "1 \u00d7 Cat cookie"
+        },
+        {
+          "selector": ".line[data-item=\"3\"] strong",
+          "kind": "text",
+          "value": "3 pt"
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Remove one Mint milk\"]",
+      "expect": [
+        {
+          "selector": "#quantity",
+          "kind": "text",
+          "value": "1 ITEMS"
+        },
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "3"
+        },
+        {
+          "selector": "#lines .line",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#download",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Mint milk\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Berry toast\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cocoa cloud\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".line[data-item=\"3\"] span",
+          "kind": "text",
+          "value": "1 \u00d7 Cat cookie"
+        },
+        {
+          "selector": ".line[data-item=\"3\"] strong",
+          "kind": "text",
+          "value": "3 pt"
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": [
+        {
+          "selector": "#quantity",
+          "kind": "text",
+          "value": "2 ITEMS"
+        },
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "7"
+        },
+        {
+          "selector": "#lines .line",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#download",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Mint milk\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".line[data-item=\"0\"] span",
+          "kind": "text",
+          "value": "1 \u00d7 Mint milk"
+        },
+        {
+          "selector": ".line[data-item=\"0\"] strong",
+          "kind": "text",
+          "value": "4 pt"
+        },
+        {
+          "selector": "button[aria-label=\"Add Berry toast\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cocoa cloud\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".line[data-item=\"3\"] span",
+          "kind": "text",
+          "value": "1 \u00d7 Cat cookie"
+        },
+        {
+          "selector": ".line[data-item=\"3\"] strong",
+          "kind": "text",
+          "value": "3 pt"
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#clear",
+      "expect": [
+        {
+          "selector": "#quantity",
+          "kind": "text",
+          "value": "0 ITEMS"
+        },
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "0"
+        },
+        {
+          "selector": "#lines .line",
+          "kind": "count",
+          "value": 0
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#download",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Add Mint milk\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Berry toast\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cocoa cloud\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Add Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
