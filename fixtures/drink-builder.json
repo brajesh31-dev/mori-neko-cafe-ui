@@ -1,0 +1,350 @@
+{
+  "slug": "drink-builder",
+  "targetId": "cup",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#size",
+      "kind": "value",
+      "value": "240"
+    },
+    {
+      "selector": "#capacity",
+      "kind": "text",
+      "value": "240 ML"
+    },
+    {
+      "selector": "#status",
+      "kind": "text",
+      "value": "Model volumes sum to 240 ml."
+    },
+    {
+      "selector": "#mint",
+      "kind": "value",
+      "value": "3"
+    },
+    {
+      "selector": "#mint-out",
+      "kind": "text",
+      "value": "3 parts"
+    },
+    {
+      "selector": "#mint-layer",
+      "kind": "attribute",
+      "attribute": "data-ml",
+      "value": "72"
+    },
+    {
+      "selector": "#milk",
+      "kind": "value",
+      "value": "5"
+    },
+    {
+      "selector": "#milk-out",
+      "kind": "text",
+      "value": "5 parts"
+    },
+    {
+      "selector": "#milk-layer",
+      "kind": "attribute",
+      "attribute": "data-ml",
+      "value": "120"
+    },
+    {
+      "selector": "#berry",
+      "kind": "value",
+      "value": "2"
+    },
+    {
+      "selector": "#berry-out",
+      "kind": "text",
+      "value": "2 parts"
+    },
+    {
+      "selector": "#berry-layer",
+      "kind": "attribute",
+      "attribute": "data-ml",
+      "value": "48"
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#equal",
+      "expect": [
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "240"
+        },
+        {
+          "selector": "#capacity",
+          "kind": "text",
+          "value": "240 ML"
+        },
+        {
+          "selector": "#status",
+          "kind": "text",
+          "value": "Model volumes sum to 240 ml."
+        },
+        {
+          "selector": "#mint",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#mint-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#mint-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "80"
+        },
+        {
+          "selector": "#milk",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#milk-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#milk-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "80"
+        },
+        {
+          "selector": "#berry",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#berry-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#berry-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "action": "select",
+      "selector": "#size",
+      "expect": [
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "360"
+        },
+        {
+          "selector": "#capacity",
+          "kind": "text",
+          "value": "360 ML"
+        },
+        {
+          "selector": "#status",
+          "kind": "text",
+          "value": "Model volumes sum to 360 ml."
+        },
+        {
+          "selector": "#mint",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#mint-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#mint-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "120"
+        },
+        {
+          "selector": "#milk",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#milk-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#milk-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "120"
+        },
+        {
+          "selector": "#berry",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#berry-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#berry-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "120"
+        }
+      ],
+      "value": "360"
+    },
+    {
+      "action": "press",
+      "selector": "#mint",
+      "expect": [
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "360"
+        },
+        {
+          "selector": "#capacity",
+          "kind": "text",
+          "value": "360 ML"
+        },
+        {
+          "selector": "#status",
+          "kind": "text",
+          "value": "Model volumes sum to 360 ml."
+        },
+        {
+          "selector": "#mint",
+          "kind": "value",
+          "value": "1"
+        },
+        {
+          "selector": "#mint-out",
+          "kind": "text",
+          "value": "1 parts"
+        },
+        {
+          "selector": "#mint-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "40"
+        },
+        {
+          "selector": "#milk",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#milk-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#milk-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "160"
+        },
+        {
+          "selector": "#berry",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#berry-out",
+          "kind": "text",
+          "value": "4 parts"
+        },
+        {
+          "selector": "#berry-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "160"
+        }
+      ],
+      "value": "Home"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "240"
+        },
+        {
+          "selector": "#capacity",
+          "kind": "text",
+          "value": "240 ML"
+        },
+        {
+          "selector": "#status",
+          "kind": "text",
+          "value": "Model volumes sum to 240 ml."
+        },
+        {
+          "selector": "#mint",
+          "kind": "value",
+          "value": "3"
+        },
+        {
+          "selector": "#mint-out",
+          "kind": "text",
+          "value": "3 parts"
+        },
+        {
+          "selector": "#mint-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "72"
+        },
+        {
+          "selector": "#milk",
+          "kind": "value",
+          "value": "5"
+        },
+        {
+          "selector": "#milk-out",
+          "kind": "text",
+          "value": "5 parts"
+        },
+        {
+          "selector": "#milk-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "120"
+        },
+        {
+          "selector": "#berry",
+          "kind": "value",
+          "value": "2"
+        },
+        {
+          "selector": "#berry-out",
+          "kind": "text",
+          "value": "2 parts"
+        },
+        {
+          "selector": "#berry-layer",
+          "kind": "attribute",
+          "attribute": "data-ml",
+          "value": "48"
+        }
+      ]
+    }
+  ]
+}
