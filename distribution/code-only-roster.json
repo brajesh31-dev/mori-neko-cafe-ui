@@ -1,0 +1,121 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "4a41df530618202aeebe9b5e54c73e6c3e47480e",
+  "controls": [
+    {
+      "slug": "receipt-counter",
+      "name": "Counter Slip",
+      "description": "A fictional point receipt with bounded quantities, exact totals, undo and text export. No real orders.",
+      "files": [
+        {
+          "path": "receipt-counter/receipt-counter.js",
+          "sha256": "a7e5c5d289ab0550bd82fdd77d534a5a1b60556a03d6d3df03f6e4fa2d4c5a5e"
+        },
+        {
+          "path": "receipt-counter/receipt-counter.css",
+          "sha256": "d44013b1a5f0f61d6f827f683e6966d03425647afa8a42608f5420014bb0d1ea"
+        },
+        {
+          "path": "types/receipt-counter.d.ts",
+          "sha256": "14a65f6fb55d5a73324b7372f13b15a0a1d994a7c80f834bb4f02c412178c2fa"
+        }
+      ]
+    },
+    {
+      "slug": "drink-builder",
+      "name": "Layered Cup",
+      "description": "Digital liquid ratios with total-preserving rounding and exact visual layer proportions. Not a real recipe.",
+      "files": [
+        {
+          "path": "drink-builder/drink-builder.js",
+          "sha256": "499ede6ef3c00742e3419cbea761e13db6ff4fe2a0248285545697f761540c41"
+        },
+        {
+          "path": "drink-builder/drink-builder.css",
+          "sha256": "fdf51d62048afebc9f257ac0827a559c0bb8ba7dbded33e29caab30b6a75b51d"
+        },
+        {
+          "path": "types/drink-builder.d.ts",
+          "sha256": "f21e70f1bbf9af85dc878858d2e34e5385f612bd670967f5f32b2872dacf2b5b"
+        }
+      ]
+    },
+    {
+      "slug": "recipe-scale",
+      "name": "Prep Card",
+      "description": "Scale fictional quantities from two portions and download actual calculated values. Not a tested recipe.",
+      "files": [
+        {
+          "path": "recipe-scale/recipe-scale.js",
+          "sha256": "25e2d5ed3ee7eeed46350d53cb06754b1e037383ab897b12aaf7960300e74d9b"
+        },
+        {
+          "path": "recipe-scale/recipe-scale.css",
+          "sha256": "6c3c35f2d92a3a051b93ced270fedbbfa9eeac06596b513823840ac57db4f0f8"
+        },
+        {
+          "path": "types/recipe-scale.d.ts",
+          "sha256": "ab58634156cd31cc8ab0762cd2fb6008d69304a763c8b3246e653ac7bf64cc40"
+        }
+      ]
+    },
+    {
+      "slug": "table-plan",
+      "name": "Window Seats",
+      "description": "Assign a fictional party to a table that meets capacity; release and undo. No actual cafe reservation.",
+      "files": [
+        {
+          "path": "table-plan/table-plan.js",
+          "sha256": "f67cddccf4f00c2b245ae140c42f6f0e6063b65256b6fe53c5c5c7d219bf9d10"
+        },
+        {
+          "path": "table-plan/table-plan.css",
+          "sha256": "41f49911c3cf7e7891b8e361c9e053863779c5231792c10e618102fdd901b394"
+        },
+        {
+          "path": "types/table-plan.d.ts",
+          "sha256": "18044e2648b615bc151b23d72e80aa90162cee5b39894ff10edd10d1d1da8435"
+        }
+      ]
+    },
+    {
+      "slug": "snack-stock",
+      "name": "Pastry Case",
+      "description": "Bounded fictional snack inventory and actual visible tray counts, undo and JSON export. No real inventory transactions.",
+      "files": [
+        {
+          "path": "snack-stock/snack-stock.js",
+          "sha256": "66615c0d16ec803643da925ee99a1227964074be4e24265a32fb9e9bcd626a9e"
+        },
+        {
+          "path": "snack-stock/snack-stock.css",
+          "sha256": "be841dfb277c638b89660a5dee83c16350ccbcbd4327d024ccb8fd608da1dcf4"
+        },
+        {
+          "path": "types/snack-stock.d.ts",
+          "sha256": "1c14605175f52f76ad5e90dfc87c3a496ae489afcc43203f641066c0cfa14da7"
+        }
+      ]
+    },
+    {
+      "slug": "visit-card",
+      "name": "Quiet Cup",
+      "description": "Personal local elapsed timer with pause/resume/reset, visual remaining time and no alarm or external reminder. Not for brewing or pet care.",
+      "files": [
+        {
+          "path": "visit-card/visit-card.js",
+          "sha256": "7c788aae17c5b9528634164f6ac5deadcfdea8645be9c8ddd84fa449f12d344d"
+        },
+        {
+          "path": "visit-card/visit-card.css",
+          "sha256": "ddfd9bf36c3eb2bec87e1f56f364a84b5f330ad75ab484699ef8e16daa8df89b"
+        },
+        {
+          "path": "types/visit-card.d.ts",
+          "sha256": "e7c702c86645088ab4c27c1ff1f83cc774ba4a68a4a60801844cb428b3f90e92"
+        }
+      ]
+    }
+  ],
+  "held": {}
+}
