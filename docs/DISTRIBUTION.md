@@ -8,14 +8,14 @@ The controls are fictional café models. Counter Slip calculates fictional point
 
 ## Exact preview archive scope
 
-| Channel | Scope | Candidate archive count |
+| Channel | Scope | Archive count |
 |---|---|---:|
 | GitHub Packages | @brajesh31-dev | 7 |
 | Umbrella and named individual prereleases | This repository | 7 |
 | Personal npm stage-ready | @brajesh31 | 7 |
 | Organization npm stage-ready | @brajesh31-dev | 7 |
 
-The intended version is 0.1.0. Preserve the existing six `neko-` individual package identities and umbrella `mori-neko-cafe-ui`. Verify registry-specific exact availability before installing. Public npm staging/publishing remains deferred for both scopes.
+Version 0.1.0 was verified public on GitHub Packages only. Preserve the existing six `neko-` individual package identities and umbrella `mori-neko-cafe-ui`. Verify registry-specific exact availability before installing. Public npm staging/publishing remains deferred for both scopes.
 
 | Control and source guide | Umbrella entry point | Individual GitHub Packages install |
 |---|---|---|
@@ -61,3 +61,7 @@ The owner requested public npm submission pause pending available reservation ca
 ## Privacy and responsible demo use
 
 Fictional points, table labels, portions, notes, stock and timer values are local browser exercise state. Avoid real financial, identity, reservation, dietary or medical information in sample data. Local exports may include user-entered state; inspect before sharing. Neither package nor gallery performs café payments, reservation, inventory service, external reminders or evaluations of food safety. [Security](../SECURITY.md) · [Privacy](privacy.md) · [Integration](integration.md) · [Testing](testing.md) · [Governance](governance.md). Original code and derived observation types retain MIT software notice; separate visual assets and third-party material are excluded. Exact checksums establish byte integrity, not validity for real-world use.
+
+## Verified publication
+
+Exact source commit `c52b6d852a9e9c0663f2c22e55b0b151b6ddf4a4` passed four hosted checks. Seven public GitHub Packages correctly linked to this repository and seven named prereleases were verified with all 21 attachment hashes and sizes matching exact local preparation. [Publication run](https://github.com/brajesh31-dev/mori-neko-cafe-ui/actions/runs/51983870814) passed all eight jobs. [Durable archive inventory](STAGING-INVENTORY.md) includes 21 exact archives, fourteen npm-scope archives not submitted. Seven live canonical sitemap routes verified; direct CDN bytes remain unverified because of network restrictions.
