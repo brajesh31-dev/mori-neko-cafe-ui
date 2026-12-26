@@ -1,0 +1,335 @@
+{
+  "slug": "recipe-scale",
+  "targetId": "prep",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#card",
+      "kind": "value",
+      "value": "toast"
+    },
+    {
+      "selector": "#portions",
+      "kind": "value",
+      "value": "2"
+    },
+    {
+      "selector": "#factor",
+      "kind": "text",
+      "value": "1\u00d7 BASE"
+    },
+    {
+      "selector": "#portion-out",
+      "kind": "text",
+      "value": "2 portions"
+    },
+    {
+      "selector": "#double",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "#ingredients .ingredient",
+      "kind": "count",
+      "value": 3
+    },
+    {
+      "selector": "#ingredients article:nth-of-type(1) h3",
+      "kind": "text",
+      "value": "Bread"
+    },
+    {
+      "selector": "#ingredients article:nth-of-type(1) strong",
+      "kind": "text",
+      "value": "2 slices"
+    },
+    {
+      "selector": "#ingredients article:nth-of-type(2) h3",
+      "kind": "text",
+      "value": "Berry topping"
+    },
+    {
+      "selector": "#ingredients article:nth-of-type(2) strong",
+      "kind": "text",
+      "value": "60 g"
+    },
+    {
+      "selector": "#ingredients article:nth-of-type(3) h3",
+      "kind": "text",
+      "value": "Cream"
+    },
+    {
+      "selector": "#ingredients article:nth-of-type(3) strong",
+      "kind": "text",
+      "value": "30 g"
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#double",
+      "expect": [
+        {
+          "selector": "#card",
+          "kind": "value",
+          "value": "toast"
+        },
+        {
+          "selector": "#portions",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#factor",
+          "kind": "text",
+          "value": "2\u00d7 BASE"
+        },
+        {
+          "selector": "#portion-out",
+          "kind": "text",
+          "value": "4 portions"
+        },
+        {
+          "selector": "#double",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#ingredients .ingredient",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) h3",
+          "kind": "text",
+          "value": "Bread"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) strong",
+          "kind": "text",
+          "value": "4 slices"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) h3",
+          "kind": "text",
+          "value": "Berry topping"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) strong",
+          "kind": "text",
+          "value": "120 g"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) h3",
+          "kind": "text",
+          "value": "Cream"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) strong",
+          "kind": "text",
+          "value": "60 g"
+        }
+      ]
+    },
+    {
+      "action": "select",
+      "selector": "#card",
+      "expect": [
+        {
+          "selector": "#card",
+          "kind": "value",
+          "value": "cup"
+        },
+        {
+          "selector": "#portions",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#factor",
+          "kind": "text",
+          "value": "2\u00d7 BASE"
+        },
+        {
+          "selector": "#portion-out",
+          "kind": "text",
+          "value": "4 portions"
+        },
+        {
+          "selector": "#double",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#ingredients .ingredient",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) h3",
+          "kind": "text",
+          "value": "Mint model liquid"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) strong",
+          "kind": "text",
+          "value": "160 ml"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) h3",
+          "kind": "text",
+          "value": "Milk model liquid"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) strong",
+          "kind": "text",
+          "value": "320 ml"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) h3",
+          "kind": "text",
+          "value": "Berry syrup model"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) strong",
+          "kind": "text",
+          "value": "40 ml"
+        }
+      ],
+      "value": "cup"
+    },
+    {
+      "action": "press",
+      "selector": "#portions",
+      "expect": [
+        {
+          "selector": "#card",
+          "kind": "value",
+          "value": "cup"
+        },
+        {
+          "selector": "#portions",
+          "kind": "value",
+          "value": "10"
+        },
+        {
+          "selector": "#factor",
+          "kind": "text",
+          "value": "5\u00d7 BASE"
+        },
+        {
+          "selector": "#portion-out",
+          "kind": "text",
+          "value": "10 portions"
+        },
+        {
+          "selector": "#double",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#ingredients .ingredient",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) h3",
+          "kind": "text",
+          "value": "Mint model liquid"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) strong",
+          "kind": "text",
+          "value": "400 ml"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) h3",
+          "kind": "text",
+          "value": "Milk model liquid"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) strong",
+          "kind": "text",
+          "value": "800 ml"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) h3",
+          "kind": "text",
+          "value": "Berry syrup model"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) strong",
+          "kind": "text",
+          "value": "100 ml"
+        }
+      ],
+      "value": "End"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#card",
+          "kind": "value",
+          "value": "toast"
+        },
+        {
+          "selector": "#portions",
+          "kind": "value",
+          "value": "2"
+        },
+        {
+          "selector": "#factor",
+          "kind": "text",
+          "value": "1\u00d7 BASE"
+        },
+        {
+          "selector": "#portion-out",
+          "kind": "text",
+          "value": "2 portions"
+        },
+        {
+          "selector": "#double",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#ingredients .ingredient",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) h3",
+          "kind": "text",
+          "value": "Bread"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(1) strong",
+          "kind": "text",
+          "value": "2 slices"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) h3",
+          "kind": "text",
+          "value": "Berry topping"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(2) strong",
+          "kind": "text",
+          "value": "60 g"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) h3",
+          "kind": "text",
+          "value": "Cream"
+        },
+        {
+          "selector": "#ingredients article:nth-of-type(3) strong",
+          "kind": "text",
+          "value": "30 g"
+        }
+      ]
+    }
+  ]
+}
