@@ -1,0 +1,469 @@
+{
+  "slug": "table-plan",
+  "targetId": "seats",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#name",
+      "kind": "value",
+      "value": "Window club"
+    },
+    {
+      "selector": "#size",
+      "kind": "value",
+      "value": "2"
+    },
+    {
+      "selector": "#count",
+      "kind": "text",
+      "value": "0 OCCUPIED / 16 OPEN SEATS"
+    },
+    {
+      "selector": "#assignments .assignment",
+      "kind": "count",
+      "value": 0
+    },
+    {
+      "selector": "#undo",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+      "kind": "attribute",
+      "attribute": "data-occupied",
+      "value": "false"
+    },
+    {
+      "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+      "kind": "attribute",
+      "attribute": "data-occupied",
+      "value": "false"
+    },
+    {
+      "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+      "kind": "attribute",
+      "attribute": "data-occupied",
+      "value": "false"
+    },
+    {
+      "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+      "kind": "attribute",
+      "attribute": "data-occupied",
+      "value": "false"
+    },
+    {
+      "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+      "kind": "disabled",
+      "value": false
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+      "expect": [
+        {
+          "selector": "#name",
+          "kind": "value",
+          "value": "Window club"
+        },
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "2"
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "2 OCCUPIED / 14 OPEN SEATS"
+        },
+        {
+          "selector": "#assignments .assignment",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "true"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"] i",
+          "kind": "text",
+          "value": "Window club / 2"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "fill",
+      "selector": "#size",
+      "expect": [
+        {
+          "selector": "#name",
+          "kind": "value",
+          "value": "Window club"
+        },
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "2 OCCUPIED / 14 OPEN SEATS"
+        },
+        {
+          "selector": "#assignments .assignment",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "true"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"] i",
+          "kind": "text",
+          "value": "Window club / 2"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ],
+      "value": "4"
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Release Window\"]",
+      "expect": [
+        {
+          "selector": "#name",
+          "kind": "value",
+          "value": "Window club"
+        },
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "0 OCCUPIED / 16 OPEN SEATS"
+        },
+        {
+          "selector": "#assignments .assignment",
+          "kind": "count",
+          "value": 0
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": [
+        {
+          "selector": "#name",
+          "kind": "value",
+          "value": "Window club"
+        },
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "4"
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "2 OCCUPIED / 14 OPEN SEATS"
+        },
+        {
+          "selector": "#assignments .assignment",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "true"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"] i",
+          "kind": "text",
+          "value": "Window club / 2"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#name",
+          "kind": "value",
+          "value": "Window club"
+        },
+        {
+          "selector": "#size",
+          "kind": "value",
+          "value": "2"
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "0 OCCUPIED / 16 OPEN SEATS"
+        },
+        {
+          "selector": "#assignments .assignment",
+          "kind": "count",
+          "value": 0
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Window table 2 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Corner table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Mint booth table 4 seats\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "attribute",
+          "attribute": "data-occupied",
+          "value": "false"
+        },
+        {
+          "selector": "button[aria-label=\"Assign Long table table 6 seats\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
