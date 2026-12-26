@@ -1,0 +1,41 @@
+name: Existing cafe model defect
+description: Report a real reproducible UI or calculation concern in an existing chapter.
+title: "[Bug]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Existing chapter and route
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Exact source revision or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Synthetic reproduction and browser/viewport
+      description: Use invented party labels, points and model values only.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual and expected state, calculation or file
+      description: Explain bounds, undo, native events or timer state as relevant. No real payment, recipe or booking.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Actual test evidence and limitations
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safe reporting
+      options:
+        - label: I omitted real customer, payment and dietary data and am not publicly disclosing a vulnerability.
+          required: true
