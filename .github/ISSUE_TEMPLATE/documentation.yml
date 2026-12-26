@@ -1,0 +1,29 @@
+name: Documentation correction
+description: Correct actual source, native contract, scope or availability information.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing document and revision
+    validations:
+      required: true
+  - type: textarea
+    id: incorrect
+    attributes:
+      label: Incorrect or missing claim with evidence
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Accurate proposed correction
+      description: Preserve six existing models; distinguish fictional math from real orders, booking, recipe or food safety, and source from deployment.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Actual source paths, links or tests
+    validations:
+      required: true
