@@ -127,3 +127,7 @@ Preserve existing original source, illustrated assets and their associated notic
 ## Installable original-code previews
 
 See the [distribution guide](docs/DISTRIBUTION.md) for six neko-prefixed individual installs, umbrella entries, native DOM observation types, archive integrity and public npm staging deferral. The illustrated fictional café gallery remains separate. This does not represent real orders, food safety or an alarm service. Install only when the exact scope version is confirmed public.
+
+### Verified v0.1.0 original-code distribution
+
+Six original neko-prefixed packages and umbrella are now verified public through GitHub Packages. [Seven named prereleases](https://github.com/brajesh31-dev/mori-neko-cafe-ui/releases) have all 21 exact attachments verified. [Publication run](https://github.com/brajesh31-dev/mori-neko-cafe-ui/actions/runs/51983870814) · [Durable archive inventory](docs/STAGING-INVENTORY.md) · [Distribution guide](docs/DISTRIBUTION.md). Fourteen public npm archives are stage-ready only, none submitted. Accurate type-only native DOM observations, original local fictional café behavior and artwork preserved; direct CDN byte checks unverified.
