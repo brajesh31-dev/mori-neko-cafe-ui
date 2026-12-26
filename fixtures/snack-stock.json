@@ -1,0 +1,383 @@
+{
+  "slug": "snack-stock",
+  "targetId": "case",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#total",
+      "kind": "text",
+      "value": "12 / 24 TREATS"
+    },
+    {
+      "selector": "#undo",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": ".treats[data-kind=\"cookie\"] .treat",
+      "kind": "count",
+      "value": 5
+    },
+    {
+      "selector": "#stock-controls .stock-row:nth-of-type(1) output",
+      "kind": "text",
+      "value": "5 / 8"
+    },
+    {
+      "selector": "button[aria-label=\"Serve Cat cookie\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Restock Cat cookie\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": ".treats[data-kind=\"berry\"] .treat",
+      "kind": "count",
+      "value": 4
+    },
+    {
+      "selector": "#stock-controls .stock-row:nth-of-type(2) output",
+      "kind": "text",
+      "value": "4 / 8"
+    },
+    {
+      "selector": "button[aria-label=\"Serve Berry bun\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Restock Berry bun\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": ".treats[data-kind=\"crumpet\"] .treat",
+      "kind": "count",
+      "value": 3
+    },
+    {
+      "selector": "#stock-controls .stock-row:nth-of-type(3) output",
+      "kind": "text",
+      "value": "3 / 8"
+    },
+    {
+      "selector": "button[aria-label=\"Serve Crumpet\"]",
+      "kind": "disabled",
+      "value": false
+    },
+    {
+      "selector": "button[aria-label=\"Restock Crumpet\"]",
+      "kind": "disabled",
+      "value": false
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Serve Cat cookie\"]",
+      "expect": [
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "11 / 24 TREATS"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"cookie\"] .treat",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(1) output",
+          "kind": "text",
+          "value": "4 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"berry\"] .treat",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(2) output",
+          "kind": "text",
+          "value": "4 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"crumpet\"] .treat",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(3) output",
+          "kind": "text",
+          "value": "3 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Restock Berry bun\"]",
+      "expect": [
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "12 / 24 TREATS"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"cookie\"] .treat",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(1) output",
+          "kind": "text",
+          "value": "4 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"berry\"] .treat",
+          "kind": "count",
+          "value": 5
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(2) output",
+          "kind": "text",
+          "value": "5 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"crumpet\"] .treat",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(3) output",
+          "kind": "text",
+          "value": "3 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": [
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "11 / 24 TREATS"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"cookie\"] .treat",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(1) output",
+          "kind": "text",
+          "value": "4 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"berry\"] .treat",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(2) output",
+          "kind": "text",
+          "value": "4 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"crumpet\"] .treat",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(3) output",
+          "kind": "text",
+          "value": "3 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#total",
+          "kind": "text",
+          "value": "12 / 24 TREATS"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"cookie\"] .treat",
+          "kind": "count",
+          "value": 5
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(1) output",
+          "kind": "text",
+          "value": "5 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Cat cookie\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"berry\"] .treat",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(2) output",
+          "kind": "text",
+          "value": "4 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Berry bun\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": ".treats[data-kind=\"crumpet\"] .treat",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#stock-controls .stock-row:nth-of-type(3) output",
+          "kind": "text",
+          "value": "3 / 8"
+        },
+        {
+          "selector": "button[aria-label=\"Serve Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Restock Crumpet\"]",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
