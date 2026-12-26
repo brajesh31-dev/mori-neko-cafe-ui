@@ -1,0 +1,184 @@
+{
+  "slug": "visit-card",
+  "targetId": "quiet",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#duration",
+      "kind": "value",
+      "value": "30"
+    },
+    {
+      "selector": "#clock",
+      "kind": "text",
+      "value": "00:30"
+    },
+    {
+      "selector": "#state",
+      "kind": "text",
+      "value": "READY"
+    },
+    {
+      "selector": "#start",
+      "kind": "text",
+      "value": "Start timer"
+    },
+    {
+      "selector": "#start",
+      "kind": "attribute",
+      "attribute": "aria-pressed",
+      "value": "false"
+    },
+    {
+      "selector": "#progress",
+      "kind": "property",
+      "property": "value",
+      "value": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": "select",
+      "selector": "#duration",
+      "expect": [
+        {
+          "selector": "#duration",
+          "kind": "value",
+          "value": "60"
+        },
+        {
+          "selector": "#clock",
+          "kind": "text",
+          "value": "01:00"
+        },
+        {
+          "selector": "#state",
+          "kind": "text",
+          "value": "READY"
+        },
+        {
+          "selector": "#start",
+          "kind": "text",
+          "value": "Start timer"
+        },
+        {
+          "selector": "#start",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "false"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 1
+        }
+      ],
+      "value": "60"
+    },
+    {
+      "action": "click",
+      "selector": "#start",
+      "expect": [
+        {
+          "selector": "#duration",
+          "kind": "value",
+          "value": "60"
+        },
+        {
+          "selector": "#state",
+          "kind": "text",
+          "value": "RUNNING"
+        },
+        {
+          "selector": "#start",
+          "kind": "text",
+          "value": "Pause timer"
+        },
+        {
+          "selector": "#start",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#duration",
+          "kind": "value",
+          "value": "60"
+        },
+        {
+          "selector": "#clock",
+          "kind": "text",
+          "value": "01:00"
+        },
+        {
+          "selector": "#state",
+          "kind": "text",
+          "value": "READY"
+        },
+        {
+          "selector": "#start",
+          "kind": "text",
+          "value": "Start timer"
+        },
+        {
+          "selector": "#start",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "false"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "action": "select",
+      "selector": "#duration",
+      "expect": [
+        {
+          "selector": "#duration",
+          "kind": "value",
+          "value": "30"
+        },
+        {
+          "selector": "#clock",
+          "kind": "text",
+          "value": "00:30"
+        },
+        {
+          "selector": "#state",
+          "kind": "text",
+          "value": "READY"
+        },
+        {
+          "selector": "#start",
+          "kind": "text",
+          "value": "Start timer"
+        },
+        {
+          "selector": "#start",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "false"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 1
+        }
+      ],
+      "value": "30"
+    }
+  ]
+}
